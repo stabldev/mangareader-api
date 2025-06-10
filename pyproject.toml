@@ -5,7 +5,7 @@ package-mode = false
 python = "^3.12"
 # fastapi with everything included
 fastapi = {extras = ["standard"], version = "^0.115.6"}
-requests = "^2.32.3"
+requests = "^2.32.4"
 pydantic-core = "^2.24.2"
 pre-commit = "^4.0.1"
 # web scraping
